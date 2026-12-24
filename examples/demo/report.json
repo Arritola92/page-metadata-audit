@@ -1,0 +1,149 @@
+{
+  "mode": "demo",
+  "summary": {
+    "needs_review": 3,
+    "ok": 1,
+    "not_checked": 1
+  },
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://docs.example.test/install",
+      "captured_at": "2026-12-24T00:00:00Z",
+      "mode": "demo",
+      "observation_status": "checked",
+      "path": "install.html",
+      "titles": [
+        "Install Relay"
+      ],
+      "descriptions": [
+        "Install the fictional Relay client."
+      ],
+      "h1": [
+        "Install Relay"
+      ],
+      "canonicals": [
+        "https://docs.example.test/install"
+      ],
+      "issues": [
+        "duplicate_titles",
+        "duplicate_descriptions"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "page": 2,
+      "url": "https://docs.example.test/duplicate",
+      "captured_at": "2026-12-24T00:00:00Z",
+      "mode": "demo",
+      "observation_status": "checked",
+      "path": "duplicate.html",
+      "titles": [
+        "Install Relay"
+      ],
+      "descriptions": [
+        "Install the fictional Relay client."
+      ],
+      "h1": [],
+      "canonicals": [
+        "https://docs.example.test/duplicate",
+        "https://docs.example.test/install"
+      ],
+      "issues": [
+        "conflicting_canonicals",
+        "missing_h1",
+        "multiple_canonical",
+        "duplicate_titles",
+        "duplicate_descriptions"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "page": 3,
+      "url": "https://docs.example.test/incomplete",
+      "captured_at": "2026-12-24T00:00:00Z",
+      "mode": "demo",
+      "observation_status": "checked",
+      "path": "incomplete.html",
+      "titles": [],
+      "descriptions": [
+        ""
+      ],
+      "h1": [
+        "One heading",
+        "Another heading"
+      ],
+      "canonicals": [
+        "javascript:void(0)"
+      ],
+      "issues": [
+        "empty_description",
+        "missing_title",
+        "multiple_h1",
+        "unsupported_canonical"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "page": 4,
+      "url": "https://docs.example.test/limits",
+      "captured_at": "2026-12-24T00:00:00Z",
+      "mode": "demo",
+      "observation_status": "checked",
+      "path": "limits.html",
+      "titles": [
+        "Relay Limits"
+      ],
+      "descriptions": [
+        "Limits for the fictional Relay example."
+      ],
+      "h1": [
+        "Relay Limits"
+      ],
+      "canonicals": [
+        "https://docs.example.test/limits"
+      ],
+      "issues": [],
+      "status": "ok"
+    },
+    {
+      "page": 5,
+      "url": "https://docs.example.test/unavailable",
+      "captured_at": "2026-12-24T00:00:00Z",
+      "mode": "demo",
+      "observation_status": "not_checked",
+      "reason": "unaccepted_observation",
+      "status": "not_checked",
+      "issues": [
+        "unaccepted_observation"
+      ]
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "field": "titles",
+      "normalized_value": "install relay",
+      "pages": [
+        1,
+        2
+      ],
+      "urls": [
+        "https://docs.example.test/install",
+        "https://docs.example.test/duplicate"
+      ]
+    },
+    {
+      "field": "descriptions",
+      "normalized_value": "install the fictional relay client.",
+      "pages": [
+        1,
+        2
+      ],
+      "urls": [
+        "https://docs.example.test/install",
+        "https://docs.example.test/duplicate"
+      ]
+    }
+  ],
+  "scope": "Returned HTML declarations only; no ranking, canonical-selection or rendered-visibility guarantee."
+}

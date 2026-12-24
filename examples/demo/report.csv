@@ -1,0 +1,6 @@
+page,url,status,title,description,h1_count,canonical,issues
+1,https://docs.example.test/install,needs_review,Install Relay,Install the fictional Relay client.,1,https://docs.example.test/install,duplicate_titles; duplicate_descriptions
+2,https://docs.example.test/duplicate,needs_review,Install Relay,Install the fictional Relay client.,0,https://docs.example.test/duplicate | https://docs.example.test/install,conflicting_canonicals; missing_h1; multiple_canonical; duplicate_titles; duplicate_descriptions
+3,https://docs.example.test/incomplete,needs_review,,,2,javascript:void(0),empty_description; missing_title; multiple_h1; unsupported_canonical
+4,https://docs.example.test/limits,ok,Relay Limits,Limits for the fictional Relay example.,1,https://docs.example.test/limits,
+5,https://docs.example.test/unavailable,not_checked,,,0,,unaccepted_observation

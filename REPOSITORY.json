@@ -1,0 +1,10 @@
+{
+  "name": "page-metadata-audit",
+  "description": "Inspect page titles, descriptions, headings and canonical declarations with source-linked reports, duplicate groups and a reproducible offline demo.",
+  "topics": [
+    "python",
+    "metadata",
+    "seo-audit",
+    "data-quality"
+  ]
+}
